@@ -2,6 +2,63 @@
   "monthlyTarget": 3200000.0,
   "orders": [
     {
+      "id": "1796552505567-jnmiczo",
+      "orderNumber": "29400303876",
+      "customerName": "عبدالله حسن الزيلعي",
+      "showroom": "عبدالمجيد الخضر",
+      "financeAmount": 128250,
+      "commission": 0,
+      "stage": "118",
+      "phone": "0561884535",
+      "carModel": "لاند كروزر",
+      "source": "محمد الهلالي الخضر",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-12-06T10:21:45.567Z",
+      "updatedAt": "2026-12-06T13:44:25.287Z"
+    },
+    {
+      "id": "1796207260141-27kvzbd",
+      "orderNumber": "29353685888",
+      "customerName": "MOHAMMADHU IRSHAD IRSHAD ILABDEEN",
+      "showroom": "هلا",
+      "financeAmount": 58115,
+      "commission": 0,
+      "stage": "120",
+      "phone": "0547708789",
+      "carModel": "راف",
+      "source": "هلا",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-12-02T10:27:40.141Z",
+      "updatedAt": "2026-12-06T10:15:08.377Z"
+    },
+    {
+      "id": "1795684031265-8gfc07o",
+      "orderNumber": "29340893109",
+      "customerName": "محمد دروبي",
+      "showroom": "توب كار",
+      "financeAmount": 91550,
+      "commission": 500,
+      "stage": "120",
+      "phone": "0",
+      "carModel": "سبورتاج",
+      "source": "كوتب",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "عند عبدالمجيد",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-11-26T09:07:11.264Z",
+      "updatedAt": "2026-12-06T10:15:04.302Z"
+    },
+    {
       "id": "1796286944904-se3jqgy",
       "orderNumber": "29366423856",
       "customerName": "سليمان نايف سليمان المطيري",
@@ -38,44 +95,6 @@
       "boardMonth": "2026-12",
       "createdAt": "2026-12-02T10:25:16.103Z",
       "updatedAt": "2026-12-03T09:40:03.681Z"
-    },
-    {
-      "id": "1795684031265-8gfc07o",
-      "orderNumber": "29340893109",
-      "customerName": "محمد دروبي",
-      "showroom": "توب كار",
-      "financeAmount": 91550,
-      "commission": 500,
-      "stage": "118",
-      "phone": "0",
-      "carModel": "سبورتاج",
-      "source": "كوتب",
-      "lastContactAt": "",
-      "inquiryStatus": "new",
-      "replied": false,
-      "notes": "عند عبدالمجيد",
-      "boardMonth": "2026-12",
-      "createdAt": "2026-11-26T09:07:11.264Z",
-      "updatedAt": "2026-12-02T12:06:15.385Z"
-    },
-    {
-      "id": "1796207260141-27kvzbd",
-      "orderNumber": "29353685888",
-      "customerName": "MOHAMMADHU IRSHAD IRSHAD ILABDEEN",
-      "showroom": "هلا",
-      "financeAmount": 58115,
-      "commission": 0,
-      "stage": "118",
-      "phone": "0547708789",
-      "carModel": "راف",
-      "source": "هلا",
-      "lastContactAt": "",
-      "inquiryStatus": "new",
-      "replied": false,
-      "notes": "",
-      "boardMonth": "2026-12",
-      "createdAt": "2026-12-02T10:27:40.141Z",
-      "updatedAt": "2026-12-02T12:06:09.842Z"
     },
     {
       "id": "1794313369905-bcmxsx9",
@@ -459,6 +478,49 @@
     }
   ],
   "history": [
+    {
+      "id": "1796564665285-cqj05vs",
+      "at": "2026-12-06T13:44:25.286Z",
+      "action": "move",
+      "orderId": "1796552505567-jnmiczo",
+      "orderNumber": "29400303876",
+      "customerName": "عبدالله حسن الزيلعي",
+      "fromStage": "77",
+      "toStage": "118",
+      "detail": "نقل الطلب #29400303876 من 77 إلى 118 (تم التمويل)"
+    },
+    {
+      "id": "1796552505568-vl6fews",
+      "at": "2026-12-06T10:21:45.568Z",
+      "action": "create",
+      "orderId": "1796552505567-jnmiczo",
+      "orderNumber": "29400303876",
+      "customerName": "عبدالله حسن الزيلعي",
+      "toStage": "77",
+      "detail": "إضافة طلب #29400303876 في المرحلة 77"
+    },
+    {
+      "id": "1796552108377-dz1jk0j",
+      "at": "2026-12-06T10:15:08.377Z",
+      "action": "move",
+      "orderId": "1796207260141-27kvzbd",
+      "orderNumber": "29353685888",
+      "customerName": "MOHAMMADHU IRSHAD IRSHAD ILABDEEN",
+      "fromStage": "118",
+      "toStage": "120",
+      "detail": "نقل الطلب #29353685888 من 118 إلى 120 (تم الاستلام)"
+    },
+    {
+      "id": "1796552104301-rljdhqy",
+      "at": "2026-12-06T10:15:04.301Z",
+      "action": "move",
+      "orderId": "1795684031265-8gfc07o",
+      "orderNumber": "29340893109",
+      "customerName": "محمد دروبي",
+      "fromStage": "118",
+      "toStage": "120",
+      "detail": "نقل الطلب #29340893109 من 118 إلى 120 (تم الاستلام)"
+    },
     {
       "id": "1796294604961-a1eqgj3",
       "at": "2026-12-03T10:43:24.961Z",
@@ -1033,5 +1095,5 @@
     }
   ],
   "deletedIds": {},
-  "updatedAt": "2026-12-03T10:43:24.961Z"
+  "updatedAt": "2026-12-06T13:44:25.287Z"
 }
