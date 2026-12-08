@@ -2,6 +2,63 @@
   "monthlyTarget": 3200000.0,
   "orders": [
     {
+      "id": "1796286944904-se3jqgy",
+      "orderNumber": "29366423856",
+      "customerName": "سليمان نايف سليمان المطيري",
+      "showroom": "الصفح",
+      "financeAmount": 89125,
+      "commission": 500,
+      "stage": "120",
+      "phone": "0",
+      "carModel": "فورتشنر",
+      "source": "",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-12-03T08:35:44.904Z",
+      "updatedAt": "2026-12-08T14:23:59.070Z"
+    },
+    {
+      "id": "1796657893874-kd6d4it",
+      "orderNumber": "29428186328",
+      "customerName": "سعيد الملالي",
+      "showroom": "العمير",
+      "financeAmount": 90505,
+      "commission": 0,
+      "stage": "118",
+      "phone": "0536393910",
+      "carModel": "النترا",
+      "source": "العمير",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-12-07T15:38:13.874Z",
+      "updatedAt": "2026-12-08T14:23:50.958Z"
+    },
+    {
+      "id": "1796724101115-6gwkt9k",
+      "orderNumber": "29430769245",
+      "customerName": "حسين علي مسفر القحطاني",
+      "showroom": "فيافي دبي",
+      "financeAmount": 151500,
+      "commission": 0,
+      "stage": "118",
+      "phone": "0",
+      "carModel": "LANDCRUSIR",
+      "source": "صلاح",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-12-08T10:01:41.115Z",
+      "updatedAt": "2026-12-08T14:23:38.333Z"
+    },
+    {
       "id": "1796658031656-q93b1e4",
       "orderNumber": "29420326922",
       "customerName": "خليل بن ابراهيم بن احمد ابوورده",
@@ -19,25 +76,6 @@
       "boardMonth": "2026-12",
       "createdAt": "2026-12-07T15:40:31.656Z",
       "updatedAt": "2026-12-07T15:40:31.656Z"
-    },
-    {
-      "id": "1796657893874-kd6d4it",
-      "orderNumber": "1138185036",
-      "customerName": "سعيد الملالي",
-      "showroom": "العمير",
-      "financeAmount": 90505,
-      "commission": 0,
-      "stage": "77",
-      "phone": "0",
-      "carModel": "0",
-      "source": "0",
-      "lastContactAt": "",
-      "inquiryStatus": "new",
-      "replied": false,
-      "notes": "",
-      "boardMonth": "2026-12",
-      "createdAt": "2026-12-07T15:38:13.874Z",
-      "updatedAt": "2026-12-07T15:38:13.874Z"
     },
     {
       "id": "1796552505567-jnmiczo",
@@ -95,25 +133,6 @@
       "boardMonth": "2026-12",
       "createdAt": "2026-11-26T09:07:11.264Z",
       "updatedAt": "2026-12-06T10:15:04.302Z"
-    },
-    {
-      "id": "1796286944904-se3jqgy",
-      "orderNumber": "29366423856",
-      "customerName": "سليمان نايف سليمان المطيري",
-      "showroom": "الصفح",
-      "financeAmount": 89125,
-      "commission": 500,
-      "stage": "118",
-      "phone": "0",
-      "carModel": "فورتشنر",
-      "source": "",
-      "lastContactAt": "",
-      "inquiryStatus": "new",
-      "replied": false,
-      "notes": "",
-      "boardMonth": "2026-12",
-      "createdAt": "2026-12-03T08:35:44.904Z",
-      "updatedAt": "2026-12-03T10:43:24.961Z"
     },
     {
       "id": "1796207116103-376hm3i",
@@ -516,6 +535,93 @@
     }
   ],
   "history": [
+    {
+      "id": "1796739839070-ags5qvl",
+      "at": "2026-12-08T14:23:59.070Z",
+      "action": "move",
+      "orderId": "1796286944904-se3jqgy",
+      "orderNumber": "29366423856",
+      "customerName": "سليمان نايف سليمان المطيري",
+      "fromStage": "118",
+      "toStage": "120",
+      "detail": "نقل الطلب #29366423856 من 118 إلى 120 (تم الاستلام)"
+    },
+    {
+      "id": "1796739830958-mzehnc7",
+      "at": "2026-12-08T14:23:50.958Z",
+      "action": "move",
+      "orderId": "1796657893874-kd6d4it",
+      "orderNumber": "29428186328",
+      "customerName": "سعيد الملالي",
+      "fromStage": "77",
+      "toStage": "118",
+      "detail": "نقل الطلب #29428186328 من 77 إلى 118 (تم التمويل)"
+    },
+    {
+      "id": "1796739818333-6ajqadz",
+      "at": "2026-12-08T14:23:38.333Z",
+      "action": "move",
+      "orderId": "1796724101115-6gwkt9k",
+      "orderNumber": "29430769245",
+      "customerName": "حسين علي مسفر القحطاني",
+      "fromStage": "77",
+      "toStage": "118",
+      "detail": "نقل الطلب #29430769245 من 77 إلى 118 (تم التمويل)"
+    },
+    {
+      "id": "1796739814739-wmr991w",
+      "at": "2026-12-08T14:23:34.739Z",
+      "action": "move",
+      "orderId": "1796657893874-kd6d4it",
+      "orderNumber": "29428186328",
+      "customerName": "سعيد الملالي",
+      "fromStage": "77",
+      "toStage": "118",
+      "detail": "نقل الطلب #29428186328 من 77 إلى 118 (تم التمويل)"
+    },
+    {
+      "id": "1796725086961-igbk6bv",
+      "at": "2026-12-08T10:18:06.961Z",
+      "action": "update",
+      "orderId": "1796724101115-6gwkt9k",
+      "orderNumber": "29430769245",
+      "customerName": "حسين علي مسفر القحطاني",
+      "fromStage": "77",
+      "toStage": "77",
+      "detail": "تعديل الطلب #29430769245 — المرحلة 77"
+    },
+    {
+      "id": "1796724101115-h4bwbgw",
+      "at": "2026-12-08T10:01:41.115Z",
+      "action": "create",
+      "orderId": "1796724101115-6gwkt9k",
+      "orderNumber": "29430769245",
+      "customerName": "حسين علي مسفر القحطاني",
+      "toStage": "77",
+      "detail": "إضافة طلب #29430769245 في المرحلة 77"
+    },
+    {
+      "id": "1796718079457-p6w5fk7",
+      "at": "2026-12-08T08:21:19.457Z",
+      "action": "update",
+      "orderId": "1796657893874-kd6d4it",
+      "orderNumber": "29428186328",
+      "customerName": "سعيد الملالي",
+      "fromStage": "77",
+      "toStage": "77",
+      "detail": "تعديل الطلب #29428186328 — المرحلة 77"
+    },
+    {
+      "id": "1796717274743-43ohxqz",
+      "at": "2026-12-08T08:07:54.743Z",
+      "action": "update",
+      "orderId": "1796657893874-kd6d4it",
+      "orderNumber": "29428186328",
+      "customerName": "سعيد الملالي",
+      "fromStage": "77",
+      "toStage": "77",
+      "detail": "تعديل الطلب #29428186328 — المرحلة 77"
+    },
     {
       "id": "1796658031656-qkcheab",
       "at": "2026-12-07T15:40:31.656Z",
@@ -1153,5 +1259,5 @@
     }
   ],
   "deletedIds": {},
-  "updatedAt": "2026-12-07T15:40:31.656Z"
+  "updatedAt": "2026-12-08T14:23:59.070Z"
 }
