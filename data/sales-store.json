@@ -2,6 +2,44 @@
   "monthlyTarget": 3200000.0,
   "orders": [
     {
+      "id": "1796828497891-vrnb20d",
+      "orderNumber": "29448301429",
+      "customerName": "احمد عواد عقيل الشمري",
+      "showroom": "السديري",
+      "financeAmount": 36000,
+      "commission": 0,
+      "stage": "77",
+      "phone": "0",
+      "carModel": "اكسنت",
+      "source": "",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-12-09T15:01:37.891Z",
+      "updatedAt": "2026-12-09T15:01:37.891Z"
+    },
+    {
+      "id": "1796724101115-6gwkt9k",
+      "orderNumber": "29430769245",
+      "customerName": "حسين علي مسفر القحطاني",
+      "showroom": "فيافي دبي",
+      "financeAmount": 151500,
+      "commission": 0,
+      "stage": "120",
+      "phone": "0",
+      "carModel": "LANDCRUSIR",
+      "source": "صلاح",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-12-08T10:01:41.115Z",
+      "updatedAt": "2026-12-09T14:08:10.027Z"
+    },
+    {
       "id": "1796286944904-se3jqgy",
       "orderNumber": "29366423856",
       "customerName": "سليمان نايف سليمان المطيري",
@@ -38,25 +76,6 @@
       "boardMonth": "2026-12",
       "createdAt": "2026-12-07T15:38:13.874Z",
       "updatedAt": "2026-12-08T14:23:50.958Z"
-    },
-    {
-      "id": "1796724101115-6gwkt9k",
-      "orderNumber": "29430769245",
-      "customerName": "حسين علي مسفر القحطاني",
-      "showroom": "فيافي دبي",
-      "financeAmount": 151500,
-      "commission": 0,
-      "stage": "118",
-      "phone": "0",
-      "carModel": "LANDCRUSIR",
-      "source": "صلاح",
-      "lastContactAt": "",
-      "inquiryStatus": "new",
-      "replied": false,
-      "notes": "",
-      "boardMonth": "2026-12",
-      "createdAt": "2026-12-08T10:01:41.115Z",
-      "updatedAt": "2026-12-08T14:23:38.333Z"
     },
     {
       "id": "1796658031656-q93b1e4",
@@ -535,6 +554,27 @@
     }
   ],
   "history": [
+    {
+      "id": "1796828497892-uh2peb6",
+      "at": "2026-12-09T15:01:37.892Z",
+      "action": "create",
+      "orderId": "1796828497891-vrnb20d",
+      "orderNumber": "29448301429",
+      "customerName": "احمد عواد عقيل الشمري",
+      "toStage": "77",
+      "detail": "إضافة طلب #29448301429 في المرحلة 77"
+    },
+    {
+      "id": "1796825290027-kyzd53g",
+      "at": "2026-12-09T14:08:10.027Z",
+      "action": "move",
+      "orderId": "1796724101115-6gwkt9k",
+      "orderNumber": "29430769245",
+      "customerName": "حسين علي مسفر القحطاني",
+      "fromStage": "118",
+      "toStage": "120",
+      "detail": "نقل الطلب #29430769245 من 118 إلى 120 (تم الاستلام)"
+    },
     {
       "id": "1796739839070-ags5qvl",
       "at": "2026-12-08T14:23:59.070Z",
@@ -1259,5 +1299,5 @@
     }
   ],
   "deletedIds": {},
-  "updatedAt": "2026-12-08T14:23:59.070Z"
+  "updatedAt": "2026-12-09T15:01:37.892Z"
 }
