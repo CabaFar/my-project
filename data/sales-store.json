@@ -2,6 +2,44 @@
   "monthlyTarget": 3200000.0,
   "orders": [
     {
+      "id": "1794313369905-bcmxsx9",
+      "orderNumber": "29051898606",
+      "customerName": "حصة فلاح فهد الشمري",
+      "showroom": "لا",
+      "financeAmount": 84225,
+      "commission": 2000,
+      "stage": "118",
+      "phone": "0553495051",
+      "carModel": "كامري -جيتور -ايدو",
+      "source": "سامي",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-11-10T12:22:49.905Z",
+      "updatedAt": "2026-12-10T12:27:37.406Z"
+    },
+    {
+      "id": "1796657893874-kd6d4it",
+      "orderNumber": "29428186328",
+      "customerName": "سعيد الملالي",
+      "showroom": "العمير",
+      "financeAmount": 90505,
+      "commission": 0,
+      "stage": "120",
+      "phone": "0536393910",
+      "carModel": "النترا",
+      "source": "العمير",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-12-07T15:38:13.874Z",
+      "updatedAt": "2026-12-10T10:07:29.824Z"
+    },
+    {
       "id": "1796828497891-vrnb20d",
       "orderNumber": "29448301429",
       "customerName": "احمد عواد عقيل الشمري",
@@ -57,25 +95,6 @@
       "boardMonth": "2026-12",
       "createdAt": "2026-12-03T08:35:44.904Z",
       "updatedAt": "2026-12-08T14:23:59.070Z"
-    },
-    {
-      "id": "1796657893874-kd6d4it",
-      "orderNumber": "29428186328",
-      "customerName": "سعيد الملالي",
-      "showroom": "العمير",
-      "financeAmount": 90505,
-      "commission": 0,
-      "stage": "118",
-      "phone": "0536393910",
-      "carModel": "النترا",
-      "source": "العمير",
-      "lastContactAt": "",
-      "inquiryStatus": "new",
-      "replied": false,
-      "notes": "",
-      "boardMonth": "2026-12",
-      "createdAt": "2026-12-07T15:38:13.874Z",
-      "updatedAt": "2026-12-08T14:23:50.958Z"
     },
     {
       "id": "1796658031656-q93b1e4",
@@ -171,25 +190,6 @@
       "boardMonth": "2026-12",
       "createdAt": "2026-12-02T10:25:16.103Z",
       "updatedAt": "2026-12-03T09:40:03.681Z"
-    },
-    {
-      "id": "1794313369905-bcmxsx9",
-      "orderNumber": "29051898606",
-      "customerName": "حصة فلاح فهد الشمري",
-      "showroom": "لا",
-      "financeAmount": 84225,
-      "commission": 2000,
-      "stage": "77",
-      "phone": "0553495051",
-      "carModel": "كامري -جيتور -ايدو",
-      "source": "سامي",
-      "lastContactAt": "",
-      "inquiryStatus": "new",
-      "replied": false,
-      "notes": "",
-      "boardMonth": "2026-12",
-      "createdAt": "2026-11-10T12:22:49.905Z",
-      "updatedAt": "2026-12-02T10:26:06.980Z"
     },
     {
       "id": "1795338953520-r35phdb",
@@ -554,6 +554,28 @@
     }
   ],
   "history": [
+    {
+      "id": "1796905657406-j1o9ot6",
+      "at": "2026-12-10T12:27:37.406Z",
+      "action": "move",
+      "orderId": "1794313369905-bcmxsx9",
+      "orderNumber": "29051898606",
+      "customerName": "حصة فلاح فهد الشمري",
+      "fromStage": "77",
+      "toStage": "118",
+      "detail": "نقل الطلب #29051898606 من 77 إلى 118 (تم التمويل)"
+    },
+    {
+      "id": "1796897249823-ox5wqq4",
+      "at": "2026-12-10T10:07:29.823Z",
+      "action": "move",
+      "orderId": "1796657893874-kd6d4it",
+      "orderNumber": "29428186328",
+      "customerName": "سعيد الملالي",
+      "fromStage": "118",
+      "toStage": "120",
+      "detail": "نقل الطلب #29428186328 من 118 إلى 120 (تم الاستلام)"
+    },
     {
       "id": "1796828497892-uh2peb6",
       "at": "2026-12-09T15:01:37.892Z",
@@ -1299,5 +1321,5 @@
     }
   ],
   "deletedIds": {},
-  "updatedAt": "2026-12-09T15:01:37.892Z"
+  "updatedAt": "2026-12-10T12:27:37.406Z"
 }
