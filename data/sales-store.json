@@ -2,13 +2,32 @@
   "monthlyTarget": 3200000.0,
   "orders": [
     {
+      "id": "1796552505567-jnmiczo",
+      "orderNumber": "29400303876",
+      "customerName": "عبدالله حسن الزيلعي",
+      "showroom": "عبدالمجيد الخضر",
+      "financeAmount": 128250,
+      "commission": 0,
+      "stage": "120",
+      "phone": "0561884535",
+      "carModel": "لاند كروزر",
+      "source": "محمد الهلالي الخضر",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-12-06T10:21:45.567Z",
+      "updatedAt": "2026-12-13T08:21:15.986Z"
+    },
+    {
       "id": "1794313369905-bcmxsx9",
       "orderNumber": "29051898606",
       "customerName": "حصة فلاح فهد الشمري",
       "showroom": "لا",
       "financeAmount": 84225,
       "commission": 2000,
-      "stage": "118",
+      "stage": "120",
       "phone": "0553495051",
       "carModel": "كامري -جيتور -ايدو",
       "source": "سامي",
@@ -18,7 +37,7 @@
       "notes": "",
       "boardMonth": "2026-12",
       "createdAt": "2026-11-10T12:22:49.905Z",
-      "updatedAt": "2026-12-10T12:27:37.406Z"
+      "updatedAt": "2026-12-13T08:21:14.421Z"
     },
     {
       "id": "1796657893874-kd6d4it",
@@ -114,25 +133,6 @@
       "boardMonth": "2026-12",
       "createdAt": "2026-12-07T15:40:31.656Z",
       "updatedAt": "2026-12-07T15:40:31.656Z"
-    },
-    {
-      "id": "1796552505567-jnmiczo",
-      "orderNumber": "29400303876",
-      "customerName": "عبدالله حسن الزيلعي",
-      "showroom": "عبدالمجيد الخضر",
-      "financeAmount": 128250,
-      "commission": 0,
-      "stage": "118",
-      "phone": "0561884535",
-      "carModel": "لاند كروزر",
-      "source": "محمد الهلالي الخضر",
-      "lastContactAt": "",
-      "inquiryStatus": "new",
-      "replied": false,
-      "notes": "",
-      "boardMonth": "2026-12",
-      "createdAt": "2026-12-06T10:21:45.567Z",
-      "updatedAt": "2026-12-06T13:44:25.287Z"
     },
     {
       "id": "1796207260141-27kvzbd",
@@ -554,6 +554,28 @@
     }
   ],
   "history": [
+    {
+      "id": "1797150075986-391zkgx",
+      "at": "2026-12-13T08:21:15.986Z",
+      "action": "move",
+      "orderId": "1796552505567-jnmiczo",
+      "orderNumber": "29400303876",
+      "customerName": "عبدالله حسن الزيلعي",
+      "fromStage": "118",
+      "toStage": "120",
+      "detail": "نقل الطلب #29400303876 من 118 إلى 120 (تم الاستلام)"
+    },
+    {
+      "id": "1797150074421-pvdo1ku",
+      "at": "2026-12-13T08:21:14.421Z",
+      "action": "move",
+      "orderId": "1794313369905-bcmxsx9",
+      "orderNumber": "29051898606",
+      "customerName": "حصة فلاح فهد الشمري",
+      "fromStage": "118",
+      "toStage": "120",
+      "detail": "نقل الطلب #29051898606 من 118 إلى 120 (تم الاستلام)"
+    },
     {
       "id": "1796905657406-j1o9ot6",
       "at": "2026-12-10T12:27:37.406Z",
@@ -1321,5 +1343,5 @@
     }
   ],
   "deletedIds": {},
-  "updatedAt": "2026-12-10T12:27:37.406Z"
+  "updatedAt": "2026-12-13T08:21:15.986Z"
 }
