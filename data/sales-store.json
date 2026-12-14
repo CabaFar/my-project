@@ -2,6 +2,25 @@
   "monthlyTarget": 3200000.0,
   "orders": [
     {
+      "id": "1796828497891-vrnb20d",
+      "orderNumber": "29448301429",
+      "customerName": "احمد عواد عقيل الشمري",
+      "showroom": "السديري",
+      "financeAmount": 36000,
+      "commission": 0,
+      "stage": "118",
+      "phone": "0",
+      "carModel": "اكسنت",
+      "source": "",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-12-09T15:01:37.891Z",
+      "updatedAt": "2026-12-13T09:31:47.516Z"
+    },
+    {
       "id": "1796552505567-jnmiczo",
       "orderNumber": "29400303876",
       "customerName": "عبدالله حسن الزيلعي",
@@ -57,25 +76,6 @@
       "boardMonth": "2026-12",
       "createdAt": "2026-12-07T15:38:13.874Z",
       "updatedAt": "2026-12-10T10:07:29.824Z"
-    },
-    {
-      "id": "1796828497891-vrnb20d",
-      "orderNumber": "29448301429",
-      "customerName": "احمد عواد عقيل الشمري",
-      "showroom": "السديري",
-      "financeAmount": 36000,
-      "commission": 0,
-      "stage": "77",
-      "phone": "0",
-      "carModel": "اكسنت",
-      "source": "",
-      "lastContactAt": "",
-      "inquiryStatus": "new",
-      "replied": false,
-      "notes": "",
-      "boardMonth": "2026-12",
-      "createdAt": "2026-12-09T15:01:37.891Z",
-      "updatedAt": "2026-12-09T15:01:37.891Z"
     },
     {
       "id": "1796724101115-6gwkt9k",
@@ -554,6 +554,17 @@
     }
   ],
   "history": [
+    {
+      "id": "1797154307516-h247rrp",
+      "at": "2026-12-13T09:31:47.516Z",
+      "action": "move",
+      "orderId": "1796828497891-vrnb20d",
+      "orderNumber": "29448301429",
+      "customerName": "احمد عواد عقيل الشمري",
+      "fromStage": "77",
+      "toStage": "118",
+      "detail": "نقل الطلب #29448301429 من 77 إلى 118 (تم التمويل)"
+    },
     {
       "id": "1797150075986-391zkgx",
       "at": "2026-12-13T08:21:15.986Z",
@@ -1343,5 +1354,5 @@
     }
   ],
   "deletedIds": {},
-  "updatedAt": "2026-12-13T08:21:15.986Z"
+  "updatedAt": "2026-12-13T09:31:47.516Z"
 }
