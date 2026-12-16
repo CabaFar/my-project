@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import SalaryRacPolicy from './SalaryRacPolicy'
+import InsuranceCalculator from './InsuranceCalculator'
 import {
   DEFAULT_MARGIN_RATES,
   loadMarginRates,
@@ -7,7 +8,7 @@ import {
   type MarginRates,
 } from './storage'
 
-type FinanceMode = 'installments' | 'fiftyfifty'
+type FinanceMode = 'installments' | 'fiftyfifty' | 'insurance'
 type AmountMode = 'amount' | 'percent'
 type CustomerType = 'converted' | 'nonconverted'
 
@@ -285,11 +286,11 @@ export default function FinanceCalculator() {
         <p className="eyebrow">أدوات المبيعات</p>
         <h2>حاسبة تمويل السيارات</h2>
         <p className="hero-sub">
-          احسب القسط أو نظام الدفعتين قبل تقديم العرض للعميل. سجّل النسب الثابتة
-          بالأعلى وغيّرها في أي وقت، والنسخ بدون رمز العملة.
+          احسب القسط أو نظام الدفعتين أو جدول التأمين قبل تقديم العرض للعميل.
         </p>
       </div>
 
+      {mode !== 'insurance' && (
       <section className="margin-rates-panel" aria-label="تسجيل النسب الثابتة">
         <div className="margin-rates-head">
           <div>
@@ -377,8 +378,9 @@ export default function FinanceCalculator() {
           </label>
         </div>
       </section>
+      )}
 
-      <div className="calc-mode-switch" role="tablist" aria-label="نوع التمويل">
+      <div className="calc-mode-switch" role="tablist" aria-label="نوع الحاسبة">
         <button
           type="button"
           role="tab"
@@ -397,9 +399,20 @@ export default function FinanceCalculator() {
         >
           نظام دفعتين 50–50
         </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={mode === 'insurance'}
+          className={mode === 'insurance' ? 'active' : ''}
+          onClick={() => setMode('insurance')}
+        >
+          حاسبة التأمين
+        </button>
       </div>
 
-      {mode === 'installments' ? (
+      {mode === 'insurance' ? (
+        <InsuranceCalculator />
+      ) : mode === 'installments' ? (
         <div className="calc-layout">
           <div className="calc-form">
             <label>
