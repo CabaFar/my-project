@@ -1576,6 +1576,59 @@ input {
   color: white;
 }
 
+.insurance-rate-chip {
+  margin: 0.15rem 0 0.35rem;
+}
+
+.insurance-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.insurance-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 560px;
+  font-size: 0.86rem;
+}
+
+.insurance-table th,
+.insurance-table td {
+  padding: 0.65rem 0.55rem;
+  border-bottom: 1px solid rgba(52, 21, 125, 0.08);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.insurance-table th {
+  background: rgba(52, 21, 125, 0.06);
+  color: var(--green-900);
+  font-weight: 700;
+}
+
+.insurance-table tbody td:first-child,
+.insurance-table thead th:first-child {
+  text-align: right;
+  position: sticky;
+  right: 0;
+  background: rgba(255, 252, 247, 0.96);
+}
+
+.insurance-table tfoot th {
+  background: rgba(3, 162, 151, 0.1);
+  color: var(--green-900);
+  font-weight: 800;
+}
+
+.insurance-empty {
+  text-align: center !important;
+  color: var(--ink-soft);
+  padding: 1.2rem 0.75rem !important;
+}
+
 .calc-layout {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
