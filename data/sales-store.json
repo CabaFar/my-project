@@ -2,6 +2,101 @@
   "monthlyTarget": 3200000.0,
   "orders": [
     {
+      "id": "1797520040247-wkd9d77",
+      "orderNumber": "1",
+      "customerName": "انتظار القبلان",
+      "showroom": "روتانا",
+      "financeAmount": 77000,
+      "commission": 0,
+      "stage": "77",
+      "phone": "0",
+      "carModel": "0",
+      "source": "ل",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-12-17T15:07:20.247Z",
+      "updatedAt": "2026-12-17T15:07:20.247Z"
+    },
+    {
+      "id": "1797517859986-h3r1n80",
+      "orderNumber": "29550249065",
+      "customerName": "سميحان الرشيدي",
+      "showroom": "الفريدي",
+      "financeAmount": 112000,
+      "commission": 0,
+      "stage": "77",
+      "phone": "0554871221",
+      "carModel": "RX",
+      "source": "فهمي",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-12-17T14:30:59.986Z",
+      "updatedAt": "2026-12-17T14:30:59.986Z"
+    },
+    {
+      "id": "1797316989685-ospfmc3",
+      "orderNumber": "29506484323",
+      "customerName": "احمد عواد عقيل الشمري",
+      "showroom": "السديري",
+      "financeAmount": 36000,
+      "commission": 0,
+      "stage": "77",
+      "phone": "0550860078",
+      "carModel": "اكسنت",
+      "source": "الجبر",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-12-15T06:43:09.685Z",
+      "updatedAt": "2026-12-17T14:29:59.421Z"
+    },
+    {
+      "id": "1797408048404-qcb2451",
+      "orderNumber": "1",
+      "customerName": "سلامه الهقص",
+      "showroom": "بالبيد",
+      "financeAmount": 77000,
+      "commission": 0,
+      "stage": "120",
+      "phone": "0",
+      "carModel": "جوليان",
+      "source": "عبدالله علي",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-12-16T08:00:48.404Z",
+      "updatedAt": "2026-12-17T10:34:38.514Z"
+    },
+    {
+      "id": "1797503670838-3f1g1k2",
+      "orderNumber": "29495925680",
+      "customerName": "الطاهر محمد اسماعيل رياشى",
+      "showroom": "رجب",
+      "financeAmount": 29998,
+      "commission": 0,
+      "stage": "77",
+      "phone": "966553765875",
+      "carModel": "سيلتوس",
+      "source": "اوتو - رجب",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-12-17T10:34:30.838Z",
+      "updatedAt": "2026-12-17T10:34:30.838Z"
+    },
+    {
       "id": "1797241036962-yt2mrdq",
       "orderNumber": "29505841473",
       "customerName": "فارس عويض العنزي",
@@ -21,25 +116,6 @@
       "updatedAt": "2026-12-17T10:18:01.383Z"
     },
     {
-      "id": "1797408048404-qcb2451",
-      "orderNumber": "1",
-      "customerName": "سلامه الهقص",
-      "showroom": "بالبيد",
-      "financeAmount": 77000,
-      "commission": 0,
-      "stage": "77",
-      "phone": "0",
-      "carModel": "جوليان",
-      "source": "عبدالله علي",
-      "lastContactAt": "",
-      "inquiryStatus": "new",
-      "replied": false,
-      "notes": "",
-      "boardMonth": "2026-12",
-      "createdAt": "2026-12-16T08:00:48.404Z",
-      "updatedAt": "2026-12-16T08:00:48.404Z"
-    },
-    {
       "id": "1797317219702-vmrunre",
       "orderNumber": "29495982746",
       "customerName": "حصه جروح فالح العنزي",
@@ -57,25 +133,6 @@
       "boardMonth": "2026-12",
       "createdAt": "2026-12-15T06:46:59.702Z",
       "updatedAt": "2026-12-15T06:46:59.702Z"
-    },
-    {
-      "id": "1797316989685-ospfmc3",
-      "orderNumber": "29506484323",
-      "customerName": "احمد عواد عقيل الشمري",
-      "showroom": "السديري",
-      "financeAmount": 36000,
-      "commission": 0,
-      "stage": "04",
-      "phone": "0550860078",
-      "carModel": "اكسنت",
-      "source": "الجبر",
-      "lastContactAt": "",
-      "inquiryStatus": "new",
-      "replied": false,
-      "notes": "",
-      "boardMonth": "2026-12",
-      "createdAt": "2026-12-15T06:43:09.685Z",
-      "updatedAt": "2026-12-15T06:43:09.685Z"
     },
     {
       "id": "1797316914423-5jg6roc",
@@ -408,16 +465,16 @@
       "financeAmount": 100000,
       "commission": 0,
       "stage": "04",
-      "createdAt": "2026-08-11T16:51:47.598Z",
-      "updatedAt": "2026-11-23T08:20:49.429Z",
-      "replied": false,
-      "notes": "",
       "phone": "",
       "carModel": "",
       "source": "",
       "lastContactAt": "",
       "inquiryStatus": "new",
-      "boardMonth": "2026-11"
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-11",
+      "createdAt": "2026-08-11T16:51:47.598Z",
+      "updatedAt": "2026-11-23T08:20:49.429Z"
     },
     {
       "id": "1786467046496-px4akf3",
@@ -427,16 +484,16 @@
       "financeAmount": 166077,
       "commission": 0,
       "stage": "04",
-      "createdAt": "2026-08-11T16:50:46.496Z",
-      "updatedAt": "2026-11-23T08:20:49.429Z",
-      "replied": false,
-      "notes": "",
       "phone": "",
       "carModel": "",
       "source": "",
       "lastContactAt": "",
       "inquiryStatus": "new",
-      "boardMonth": "2026-11"
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-11",
+      "createdAt": "2026-08-11T16:50:46.496Z",
+      "updatedAt": "2026-11-23T08:20:49.429Z"
     },
     {
       "id": "1795343151578-rrbcx92",
@@ -579,16 +636,16 @@
       "financeAmount": 94729,
       "commission": 2100,
       "stage": "120",
-      "createdAt": "2026-08-11T16:49:12.012Z",
-      "updatedAt": "2026-11-01T08:30:22.285Z",
-      "replied": false,
-      "notes": "",
       "phone": "",
       "carModel": "",
       "source": "",
       "lastContactAt": "",
       "inquiryStatus": "new",
-      "boardMonth": "2026-08"
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-08",
+      "createdAt": "2026-08-11T16:49:12.012Z",
+      "updatedAt": "2026-11-01T08:30:22.285Z"
     },
     {
       "id": "1786466307665-0xrz1ui",
@@ -650,6 +707,61 @@
   ],
   "history": [
     {
+      "id": "1797520040248-fnlll79",
+      "at": "2026-12-17T15:07:20.248Z",
+      "action": "create",
+      "orderId": "1797520040247-wkd9d77",
+      "orderNumber": "1",
+      "customerName": "انتظار القبلان",
+      "fromStage": null,
+      "toStage": "77",
+      "detail": "إضافة طلب #1 في المرحلة 77"
+    },
+    {
+      "id": "1797517859986-pflvbiq",
+      "at": "2026-12-17T14:30:59.986Z",
+      "action": "create",
+      "orderId": "1797517859986-h3r1n80",
+      "orderNumber": "29550249065",
+      "customerName": "سميحان الرشيدي",
+      "fromStage": null,
+      "toStage": "77",
+      "detail": "إضافة طلب #29550249065 في المرحلة 77"
+    },
+    {
+      "id": "1797517799421-gud7e31",
+      "at": "2026-12-17T14:29:59.421Z",
+      "action": "move",
+      "orderId": "1797316989685-ospfmc3",
+      "orderNumber": "29506484323",
+      "customerName": "احمد عواد عقيل الشمري",
+      "fromStage": "04",
+      "toStage": "77",
+      "detail": "نقل الطلب #29506484323 من 04 إلى 77 (عقد جاهز)"
+    },
+    {
+      "id": "1797503678514-rtf5270",
+      "at": "2026-12-17T10:34:38.514Z",
+      "action": "move",
+      "orderId": "1797408048404-qcb2451",
+      "orderNumber": "1",
+      "customerName": "سلامه الهقص",
+      "fromStage": "77",
+      "toStage": "120",
+      "detail": "نقل الطلب #1 من 77 إلى 120 (تم الاستلام)"
+    },
+    {
+      "id": "1797503670838-sqesce0",
+      "at": "2026-12-17T10:34:30.838Z",
+      "action": "create",
+      "orderId": "1797503670838-3f1g1k2",
+      "orderNumber": "29495925680",
+      "customerName": "الطاهر محمد اسماعيل رياشى",
+      "fromStage": null,
+      "toStage": "77",
+      "detail": "إضافة طلب #29495925680 في المرحلة 77"
+    },
+    {
       "id": "1797502681383-onp9uor",
       "at": "2026-12-17T10:18:01.383Z",
       "action": "update",
@@ -678,7 +790,6 @@
       "orderId": "1797408048404-qcb2451",
       "orderNumber": "1",
       "customerName": "سلامه الهقص",
-      "fromStage": null,
       "toStage": "77",
       "detail": "إضافة طلب #1 في المرحلة 77"
     },
@@ -934,6 +1045,7 @@
       "orderId": "1796552505567-jnmiczo",
       "orderNumber": "29400303876",
       "customerName": "عبدالله حسن الزيلعي",
+      "fromStage": null,
       "toStage": "77",
       "detail": "إضافة طلب #29400303876 في المرحلة 77"
     },
@@ -999,6 +1111,7 @@
       "orderId": "1796286944904-se3jqgy",
       "orderNumber": "29366423856",
       "customerName": "سليمان نايف سليمان المطيري",
+      "fromStage": null,
       "toStage": "77",
       "detail": "إضافة طلب #29366423856 في المرحلة 77"
     },
@@ -1028,6 +1141,8 @@
       "id": "1796207274814-u8815mi",
       "at": "2026-12-02T10:27:54.814Z",
       "action": "target",
+      "fromStage": null,
+      "toStage": null,
       "detail": "تم تحديث التارقت الشهري إلى 3,200,000 ر.س"
     },
     {
@@ -1037,6 +1152,7 @@
       "orderId": "1796207260141-27kvzbd",
       "orderNumber": "29353685888",
       "customerName": "MOHAMMADHU IRSHAD IRSHAD ILABDEEN",
+      "fromStage": null,
       "toStage": "77",
       "detail": "إضافة طلب #29353685888 في المرحلة 77"
     },
@@ -1069,6 +1185,7 @@
       "orderId": "1796207116103-376hm3i",
       "orderNumber": "29324591396",
       "customerName": "طراد عايد غربي الشمري",
+      "fromStage": null,
       "toStage": "118",
       "detail": "إضافة طلب #29324591396 في المرحلة 118"
     },
@@ -1076,6 +1193,8 @@
       "id": "1796207034362-41z8xl8",
       "at": "2026-12-02T10:23:54.362Z",
       "action": "month_carry",
+      "fromStage": null,
+      "toStage": null,
       "detail": "ترحيل 2 طلب (77) من نوفمبر 2026 إلى ديسمبر 2026"
     },
     {
@@ -1228,6 +1347,7 @@
       "orderId": "1795684031265-8gfc07o",
       "orderNumber": "29275359336",
       "customerName": "محمد دروبي",
+      "fromStage": null,
       "toStage": "04",
       "detail": "إضافة طلب #29275359336 في المرحلة 04"
     },
@@ -1238,6 +1358,7 @@
       "orderId": "1795615605829-xkfa2gv",
       "orderNumber": "65250.00",
       "customerName": "29251636466",
+      "fromStage": null,
       "toStage": "120",
       "detail": "إضافة طلب #65250.00 في المرحلة 120"
     },
@@ -1248,6 +1369,7 @@
       "orderId": "1795615439640-ejec7mr",
       "orderNumber": "29260656546",
       "customerName": "هشام دهام المشعل",
+      "fromStage": null,
       "toStage": "77",
       "detail": "إضافة طلب #29260656546 في المرحلة 77"
     },
@@ -1255,6 +1377,8 @@
       "id": "1795422049429-r3ch7pk",
       "at": "2026-11-23T08:20:49.429Z",
       "action": "month_carry",
+      "fromStage": null,
+      "toStage": null,
       "detail": "ترحيل 2 طلب (04) من أكتوبر 2026 إلى نوفمبر 2026"
     },
     {
@@ -1264,6 +1388,7 @@
       "orderId": "1795343151578-rrbcx92",
       "orderNumber": "29156107079",
       "customerName": "سعيد مبارك بن سعيد الملالي",
+      "fromStage": null,
       "toStage": "04",
       "detail": "إضافة طلب #29156107079 في المرحلة 04"
     },
@@ -1274,6 +1399,7 @@
       "orderId": "1795341696331-pmpons8",
       "orderNumber": "29171895371",
       "customerName": "حمود نجاء آسيود الرشيدي",
+      "fromStage": null,
       "toStage": "04",
       "detail": "إضافة طلب #29171895371 في المرحلة 04"
     },
@@ -1284,6 +1410,7 @@
       "orderId": "1795338953520-r35phdb",
       "orderNumber": "29218240091",
       "customerName": "سعود الزايد",
+      "fromStage": null,
       "toStage": "04",
       "detail": "إضافة طلب #29218240091 في المرحلة 04"
     },
@@ -1371,6 +1498,7 @@
       "orderId": "1794835739824-kpv7qfc",
       "orderNumber": "29070883152",
       "customerName": "صالح ابراهيم الرخيص",
+      "fromStage": null,
       "toStage": "77",
       "detail": "إضافة طلب #29070883152 في المرحلة 77"
     },
@@ -1381,6 +1509,7 @@
       "orderId": "1794752168266-2lpru5s",
       "orderNumber": "29088138556",
       "customerName": "محمد سلطان مسفر القحطاني",
+      "fromStage": null,
       "toStage": "77",
       "detail": "إضافة طلب #29088138556 في المرحلة 77"
     },
@@ -1402,6 +1531,7 @@
       "orderId": "1794470384417-hsakdgn",
       "orderNumber": "29014059026",
       "customerName": "خزنه قنيان عتيق الشمري",
+      "fromStage": null,
       "toStage": "04",
       "detail": "إضافة طلب #29014059026 في المرحلة 04"
     },
@@ -1412,6 +1542,7 @@
       "orderId": "1794388517188-0qrhonb",
       "orderNumber": "28946748396",
       "customerName": "نواف سعود مقبل الاسلمي الشمري",
+      "fromStage": null,
       "toStage": "04",
       "detail": "إضافة طلب #28946748396 في المرحلة 04"
     },
@@ -1433,6 +1564,7 @@
       "orderId": "1794313369905-bcmxsx9",
       "orderNumber": "29051898606",
       "customerName": "حصة فلاح فهد الشمري",
+      "fromStage": null,
       "toStage": "04",
       "detail": "إضافة طلب #29051898606 في المرحلة 04"
     },
@@ -1443,6 +1575,7 @@
       "orderId": "1794304171646-yoag5bq",
       "orderNumber": "29057866256",
       "customerName": "منال كامل الشمري",
+      "fromStage": null,
       "toStage": "77",
       "detail": "إضافة طلب #29057866256 في المرحلة 77"
     },
@@ -1450,18 +1583,24 @@
       "id": "1794302454018-r1uzwkl",
       "at": "2026-11-10T09:20:54.018Z",
       "action": "target",
+      "fromStage": null,
+      "toStage": null,
       "detail": "تم تحديث التارقت الشهري إلى 3,000,000 ر.س"
     },
     {
       "id": "1793521843712-ho2ez0g",
       "at": "2026-11-01T08:30:43.712Z",
       "action": "month_carry",
+      "fromStage": null,
+      "toStage": null,
       "detail": "ترحيل 2 طلب (04) من سبتمبر 2026 إلى أكتوبر 2026"
     },
     {
       "id": "1793521834280-j7cwmeq",
       "at": "2026-11-01T08:30:34.280Z",
       "action": "month_carry",
+      "fromStage": null,
+      "toStage": null,
       "detail": "ترحيل 2 طلب (04) من أغسطس 2026 إلى سبتمبر 2026"
     },
     {
@@ -1533,5 +1672,5 @@
     }
   ],
   "deletedIds": {},
-  "updatedAt": "2026-12-17T10:18:01.383Z"
+  "updatedAt": "2026-12-17T15:07:20.248Z"
 }
