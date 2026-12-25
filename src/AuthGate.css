@@ -1,0 +1,127 @@
+/* شاشة تسجيل الدخول — متناسقة مع هوية الداشبورد (بنفسجي + فيروزي) */
+.auth-gate {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+  font-family: var(--font-body, 'IBM Plex Sans Arabic', sans-serif);
+  color: var(--ink, #1a1430);
+  background:
+    radial-gradient(circle at 15% 10%, rgba(52, 21, 125, 0.18), rgba(52, 21, 125, 0) 55%),
+    radial-gradient(circle at 85% 90%, rgba(3, 162, 151, 0.16), rgba(3, 162, 151, 0) 55%),
+    var(--sand, #f4f2f9);
+}
+
+.auth-card {
+  width: min(100%, 24rem);
+  background: var(--white, #ffffff);
+  border: 1px solid var(--line, rgba(52, 21, 125, 0.14));
+  border-radius: var(--radius, 18px);
+  box-shadow: var(--shadow, 0 18px 50px rgba(26, 10, 61, 0.12));
+  padding: 2rem 1.75rem;
+}
+
+.auth-title {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-display, 'Tajawal', sans-serif);
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--green-900, #34157d);
+  text-align: center;
+}
+
+.auth-subtitle {
+  margin: 0 0 1.5rem;
+  color: var(--ink-soft, #5c5672);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.auth-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.auth-label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink, #1a1430);
+}
+
+.auth-input {
+  width: 100%;
+  border: 1px solid var(--line, rgba(52, 21, 125, 0.14));
+  border-radius: 12px;
+  padding: 0.75rem 0.85rem;
+  background: var(--white, #ffffff);
+  color: var(--ink, #1a1430);
+  font: inherit;
+  text-align: left;
+  outline: none;
+}
+
+.auth-input:focus {
+  border-color: var(--green-700, #5a35b8);
+  box-shadow: 0 0 0 4px rgba(52, 21, 125, 0.12);
+}
+
+.auth-input:disabled {
+  opacity: 0.65;
+}
+
+.auth-form-error {
+  margin: 0;
+  color: #b42318;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.auth-submit {
+  border: 0;
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  background: var(--green-900, #34157d);
+  color: var(--white, #ffffff);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-submit:hover:not(:disabled) {
+  background: var(--green-800, #4220a0);
+}
+
+.auth-submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.auth-signout {
+  position: fixed;
+  inset-inline-start: 1rem;
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  z-index: 60;
+  border: 1px solid var(--line, rgba(52, 21, 125, 0.14));
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--green-900, #34157d);
+  font-family: var(--font-body, 'IBM Plex Sans Arabic', sans-serif);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(26, 10, 61, 0.14);
+}
+
+.auth-signout:hover:not(:disabled) {
+  background: var(--green-100, #efeaf8);
+}
+
+.auth-signout:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
