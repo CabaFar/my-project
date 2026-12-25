@@ -4,7 +4,7 @@ const STORAGE_KEY = 'riyadh-bank-sales-orders'
 const TARGET_KEY = 'riyadh-bank-monthly-target'
 const HISTORY_KEY = 'riyadh-bank-sales-history'
 const DELETED_KEY = 'riyadh-bank-deleted-ids'
-const MARGIN_RATES_KEY = 'riyadh-bank-margin-rates'
+const MARGIN_RATES_KEY = 'riyadh-bank-margin-rates-v2'
 
 export type MarginRates = {
   installmentsConverted: string
@@ -14,10 +14,10 @@ export type MarginRates = {
 }
 
 export const DEFAULT_MARGIN_RATES: MarginRates = {
-  installmentsConverted: '4.89',
-  installmentsNonConverted: '5.39',
-  fiftyFiftyConverted: '5.99',
-  fiftyFiftyNonConverted: '6.49',
+  installmentsConverted: '5.09',
+  installmentsNonConverted: '5.19',
+  fiftyFiftyConverted: '6.49',
+  fiftyFiftyNonConverted: '6.74',
 }
 
 function normalizeMarginRate(raw: unknown, fallback: string): string {
