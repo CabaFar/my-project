@@ -19,8 +19,8 @@ export function getSupabase(): SupabaseClient | null {
   if (!client || clientKey !== key) {
     client = createClient(config.url, config.anonKey, {
       auth: {
-        persistSession: false,
-        autoRefreshToken: false,
+        persistSession: true,
+        autoRefreshToken: true,
         detectSessionInUrl: false,
       },
       realtime: {
