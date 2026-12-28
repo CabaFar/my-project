@@ -2,6 +2,25 @@
   "monthlyTarget": 2850000.0,
   "orders": [
     {
+      "id": "1796658031656-q93b1e4",
+      "orderNumber": "29588644652",
+      "customerName": "احمد القبلان",
+      "showroom": "فيافي دبي",
+      "financeAmount": 191017,
+      "commission": 0,
+      "stage": "120",
+      "phone": "0",
+      "carModel": "لاند",
+      "source": "",
+      "lastContactAt": "",
+      "inquiryStatus": "new",
+      "replied": false,
+      "notes": "",
+      "boardMonth": "2026-12",
+      "createdAt": "2026-12-07T15:40:31.656Z",
+      "updatedAt": "2026-12-28T11:14:27.207Z"
+    },
+    {
       "id": "1797520040247-wkd9d77",
       "orderNumber": "29582202286",
       "customerName": "انتظار القبلان",
@@ -19,25 +38,6 @@
       "boardMonth": "2026-12",
       "createdAt": "2026-12-17T15:07:20.247Z",
       "updatedAt": "2026-12-25T00:27:08.584Z"
-    },
-    {
-      "id": "1796658031656-q93b1e4",
-      "orderNumber": "29588644652",
-      "customerName": "احمد القبلان",
-      "showroom": "فيافي دبي",
-      "financeAmount": 191017,
-      "commission": 0,
-      "stage": "118",
-      "phone": "0",
-      "carModel": "لاند",
-      "source": "",
-      "lastContactAt": "",
-      "inquiryStatus": "new",
-      "replied": false,
-      "notes": "",
-      "boardMonth": "2026-12",
-      "createdAt": "2026-12-07T15:40:31.656Z",
-      "updatedAt": "2026-12-25T00:26:57.539Z"
     },
     {
       "id": "1797241036962-yt2mrdq",
@@ -725,6 +725,17 @@
     }
   ],
   "history": [
+    {
+      "id": "1798456467207-yyocjz1",
+      "at": "2026-12-28T11:14:27.207Z",
+      "action": "move",
+      "orderId": "1796658031656-q93b1e4",
+      "orderNumber": "29588644652",
+      "customerName": "احمد القبلان",
+      "fromStage": "118",
+      "toStage": "120",
+      "detail": "نقل الطلب #29588644652 من 118 إلى 120 (تم الاستلام)"
+    },
     {
       "id": "1798158428584-vbact5x",
       "at": "2026-12-25T00:27:08.584Z",
@@ -1941,5 +1952,5 @@
     }
   ],
   "deletedIds": {},
-  "updatedAt": "2026-12-25T00:27:08.584Z"
+  "updatedAt": "2026-12-28T11:14:27.207Z"
 }
