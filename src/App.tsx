@@ -34,6 +34,7 @@ import type {
 import {
   CARRY_MONTH_STAGES,
   INQUIRY_STATUSES,
+  ORDER_CITIES,
   ORDER_SOURCES,
   INQUIRY_STATUS_LABELS,
   canCarryToNextMonth,
@@ -68,6 +69,7 @@ const EMPTY_FORM = {
   phone: '',
   carModel: '',
   source: '',
+  city: '',
   lastContactAt: '',
   inquiryStatus: 'new' as InquiryStatus,
   notes: '',
@@ -276,6 +278,7 @@ function normalizeOrder(order: Order): Order {
     phone: typeof order.phone === 'string' ? order.phone : '',
     carModel: typeof order.carModel === 'string' ? order.carModel : '',
     source: typeof order.source === 'string' ? order.source : '',
+    city: typeof order.city === 'string' ? order.city : '',
     lastContactAt: typeof order.lastContactAt === 'string' ? order.lastContactAt : '',
     inquiryStatus,
     replied: repliedFromInquiryStatus(inquiryStatus),
@@ -608,7 +611,8 @@ export default function App() {
       o.showroom.toLowerCase().includes(q) ||
       o.phone.toLowerCase().includes(q) ||
       o.carModel.toLowerCase().includes(q) ||
-      o.source.toLowerCase().includes(q)
+      o.source.toLowerCase().includes(q) ||
+      (o.city || '').toLowerCase().includes(q)
     )
   })
 
@@ -745,6 +749,7 @@ export default function App() {
       phone: order.phone || '',
       carModel: order.carModel || '',
       source: order.source || '',
+      city: order.city || '',
       lastContactAt: order.lastContactAt || '',
       inquiryStatus: resolveInquiryStatus(order),
       notes: order.notes || '',
@@ -821,6 +826,7 @@ export default function App() {
                 phone: form.phone.trim(),
                 carModel: form.carModel.trim(),
                 source: form.source.trim(),
+                city: form.city.trim(),
                 lastContactAt: form.lastContactAt,
                 inquiryStatus,
                 replied: repliedFromInquiryStatus(inquiryStatus),
@@ -854,6 +860,7 @@ export default function App() {
         phone: form.phone.trim(),
         carModel: form.carModel.trim(),
         source: form.source.trim(),
+        city: form.city.trim(),
         lastContactAt: form.lastContactAt,
         inquiryStatus,
         replied: repliedFromInquiryStatus(inquiryStatus),
@@ -1231,6 +1238,7 @@ export default function App() {
                       {order.showroom}
                       {order.carModel ? ` · ${order.carModel}` : ''}
                       {order.source ? ` · المصدر: ${order.source}` : ''}
+                      {order.city ? ` · المدينة: ${order.city}` : ''}
                     </span>
                     <span>
                       أُضيف قبل {daysSinceAdded(order)} يوم · آخر تواصل:{' '}
@@ -1433,6 +1441,12 @@ export default function App() {
                               <strong>{order.source}</strong>
                             </p>
                           ) : null}
+                          {order.city ? (
+                            <p>
+                              <span>المدينة</span>
+                              <strong>{order.city}</strong>
+                            </p>
+                          ) : null}
                           <p>
                             <span>آخر تواصل</span>
                             <strong lang="en">{formatDateDisplay(order.lastContactAt)}</strong>
@@ -1630,6 +1644,28 @@ export default function App() {
                     ) : null}
                   </select>
                 </label>
+                <label>
+                  المدينة
+                  <select
+                    value={form.city}
+                    onChange={(e) =>
+                      setForm((f) => ({ ...f, city: e.target.value }))
+                    }
+                  >
+                    <option value="">غير محددة</option>
+                    {ORDER_CITIES.map((city) => (
+                      <option key={city} value={city}>
+                        {city}
+                      </option>
+                    ))}
+                    {form.city && !ORDER_CITIES.includes(form.city) ? (
+                      <option value={form.city}>{form.city}</option>
+                    ) : null}
+                  </select>
+                </label>
+              </div>
+
+              <div className="form-row">
                 <label>
                   تاريخ آخر تواصل
                   <input

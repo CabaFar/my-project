@@ -31,6 +31,26 @@ export const ORDER_SOURCES: string[] = [
   'حراج',
 ]
 
+/** مدن الطلب الجاهزة في نموذج الإضافة/التعديل (حقل اختياري) */
+export const ORDER_CITIES: string[] = [
+  'حائل',
+  'الرياض',
+  'تبوك',
+  'القصيم',
+  'عرعر',
+  'سكاكا',
+  'الدمام',
+  'الخبر',
+  'الاحساء',
+  'جدة',
+  'طريف',
+  'المدينة المنورة',
+  'مكة',
+  'ابها',
+  'نجران',
+  'جيزان',
+]
+
 export function isInquiryStatus(value: unknown): value is InquiryStatus {
   return (
     value === 'new' ||
@@ -64,6 +84,8 @@ export interface Order {
   carModel: string
   /** مصدر الطلب */
   source: string
+  /** مدينة الطلب (اختيارية؛ الطلبات القديمة قد لا تحملها) */
+  city?: string
   /** تاريخ آخر تواصل (YYYY-MM-DD) */
   lastContactAt: string
   /** حالة متابعة الطلبات الجديدة */
