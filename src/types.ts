@@ -22,6 +22,15 @@ export const INQUIRY_STATUS_LABELS: Record<InquiryStatus, string> = {
   declined: 'لايرغب',
 }
 
+/** تصنيفات مصدر الطلب الجاهزة في نموذج الإضافة/التعديل */
+export const ORDER_SOURCES: string[] = [
+  'مندوب معرض 🚗',
+  'مندوب وكالة 🚙',
+  'موظف فرع 🏦',
+  'عميل مباشر',
+  'حراج',
+]
+
 export function isInquiryStatus(value: unknown): value is InquiryStatus {
   return (
     value === 'new' ||

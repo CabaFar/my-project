@@ -302,6 +302,78 @@ input {
   animation: fadeUp 0.72s ease both;
 }
 
+.followup-panel {
+  background: rgba(255, 248, 235, 0.96);
+  border: 1px solid #e8c98a;
+  border-radius: var(--radius);
+  padding: 1.15rem 1.2rem 1.25rem;
+  display: grid;
+  gap: 0.9rem;
+  animation: fadeUp 0.71s ease both;
+  box-shadow: 0 10px 28px rgba(26, 10, 61, 0.05);
+}
+
+.followup-head h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--green-900);
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.followup-count {
+  background: #b45309;
+  color: white;
+  border-radius: 999px;
+  min-width: 1.7rem;
+  height: 1.7rem;
+  padding: 0 0.45rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.followup-head p {
+  margin: 0.35rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.followup-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.followup-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.75rem 0.9rem;
+}
+
+.followup-main {
+  display: grid;
+  gap: 0.2rem;
+  min-width: 0;
+}
+
+.followup-main span {
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+}
+
 .target-panel {
   background: rgba(255, 252, 247, 0.94);
   border: 1px solid var(--line);
@@ -1165,16 +1237,19 @@ input {
   font-weight: 500;
 }
 
-.order-form input {
+.order-form input,
+.order-form select {
   border: 1px solid var(--line);
   border-radius: 12px;
   padding: 0.8rem 0.9rem;
   background: white;
   color: var(--ink);
   outline: none;
+  font: inherit;
 }
 
-.order-form input:focus {
+.order-form input:focus,
+.order-form select:focus {
   border-color: var(--green-700);
   box-shadow: 0 0 0 4px rgba(52, 21, 125, 0.12);
 }

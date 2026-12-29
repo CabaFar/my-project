@@ -34,6 +34,7 @@ import type {
 import {
   CARRY_MONTH_STAGES,
   INQUIRY_STATUSES,
+  ORDER_SOURCES,
   INQUIRY_STATUS_LABELS,
   canCarryToNextMonth,
   canExportToExcel,
@@ -107,6 +108,33 @@ function startOfDay(d: Date): Date {
   const x = new Date(d)
   x.setHours(0, 0, 0, 0)
   return x
+}
+
+/** تاريخ اليوم المحلي بصيغة YYYY-MM-DD */
+function localTodayKey(): string {
+  const d = new Date()
+  const pad = (n: number) => String(n).padStart(2, '0')
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`
+}
+
+/** عدد الأيام الكاملة منذ إضافة الطلب، أو null إن كان التاريخ غير صالح */
+function daysSinceAdded(order: Order): number | null {
+  const created = new Date(order.createdAt)
+  if (Number.isNaN(created.getTime())) return null
+  const diff = startOfDay(new Date()).getTime() - startOfDay(created).getTime()
+  return Math.round(diff / 86_400_000)
+}
+
+/**
+ * طلب موافقة مبدئية (04) يحتاج متابعة اليوم:
+ * مضى على إضافته يوم أو أكثر، وتاريخ آخر تواصل فارغ أو قبل اليوم.
+ */
+function needsFollowUpToday(order: Order): boolean {
+  if (order.stage !== '04') return false
+  const days = daysSinceAdded(order)
+  if (days === null || days < 1) return false
+  const last = (order.lastContactAt || '').trim()
+  return !last || last < localTodayKey()
 }
 
 function startOfWeek(d: Date): Date {
@@ -561,6 +589,10 @@ export default function App() {
   const yearMonths = monthsOfYear(boardYear)
 
   const monthOrders = orders.filter((o) => o.boardMonth === selectedMonth)
+
+  const followUpOrders = orders
+    .filter(needsFollowUpToday)
+    .sort((a, b) => a.createdAt.localeCompare(b.createdAt))
 
   const dateFiltered = monthOrders.filter((o) =>
     matchesDateFilter(o.createdAt, dateFilter),
@@ -1176,6 +1208,48 @@ export default function App() {
           </p>
         </section>
 
+        {followUpOrders.length > 0 ? (
+          <section className="followup-panel" aria-label="يحتاج متابعة اليوم">
+            <div className="followup-head">
+              <h3>
+                يحتاج متابعة اليوم
+                <span className="followup-count">{followUpOrders.length}</span>
+              </h3>
+              <p>
+                طلبات موافقة مبدئية (04) مضى على إضافتها يوم أو أكثر دون تحديث
+                تاريخ آخر تواصل.
+              </p>
+            </div>
+            <ul className="followup-list">
+              {followUpOrders.map((order) => (
+                <li key={order.id} className="followup-item">
+                  <div className="followup-main">
+                    <strong>
+                      #{order.orderNumber} — {order.customerName}
+                    </strong>
+                    <span>
+                      {order.showroom}
+                      {order.carModel ? ` · ${order.carModel}` : ''}
+                      {order.source ? ` · المصدر: ${order.source}` : ''}
+                    </span>
+                    <span>
+                      أُضيف قبل {daysSinceAdded(order)} يوم · آخر تواصل:{' '}
+                      {formatDateDisplay(order.lastContactAt)}
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    className="icon-btn"
+                    onClick={() => openEdit(order)}
+                  >
+                    تعديل
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
+
         <section className="filters-panel" aria-label="فلاتر سريعة">
           <div className="filter-block">
             <h3>المراحل</h3>
@@ -1539,13 +1613,22 @@ export default function App() {
               <div className="form-row">
                 <label>
                   مصدر الطلب
-                  <input
+                  <select
                     value={form.source}
                     onChange={(e) =>
                       setForm((f) => ({ ...f, source: e.target.value }))
                     }
-                    placeholder="مثال: معرض / إحالة / إعلان"
-                  />
+                  >
+                    <option value="">غير محدد</option>
+                    {ORDER_SOURCES.map((source) => (
+                      <option key={source} value={source}>
+                        {source}
+                      </option>
+                    ))}
+                    {form.source && !ORDER_SOURCES.includes(form.source) ? (
+                      <option value={form.source}>{form.source}</option>
+                    ) : null}
+                  </select>
                 </label>
                 <label>
                   تاريخ آخر تواصل
